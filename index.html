@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meesho Clone – Bootstrap</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+    background:#fff4fb;
+    font-family: Arial, sans-serif;
+}
+.logo{width:150px}
+
+/* Search */
+.search-box{
+    border:1px solid #cfcfcf;
+    border-radius:4px;
+    padding:6px 10px;
+}
+
+/* Category */
+.category-bar a:hover{
+    color:#8a005a;
+    text-decoration:underline;
+}
+
+
+/* Banner */
+.banner{position:relative}
+.banner-content{
+    position:absolute;
+    top:50%;
+    right:8%;
+    transform:translateY(-50%);
+    color:#fff;
+}
+
+/* Benefits */
+.benefits-bar{
+    background:#fff;
+    border:1px solid #e6b7d6;
+    border-radius:14px;
+}
+
+/* Dress */
+.dress img{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    background:#f7eaf1;
+    padding:10px;
+}
+
+/* Gold */
+.gold-btn{
+    position:absolute;
+    bottom:80px;
+    left:200px;
+    background:#3F1F11;
+    color:#f3d38c;
+    padding:18px 50px;
+    border:1.5px solid #f3d38c;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:22px;
+}
+.gold-card img{
+    width:190px;
+    height:260px;
+    border-radius:120px 120px 14px 14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.18);
+}
+.gold-card img:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30x rgb;
+}
+
+/* Brand scroll */
+.brand-wrapper{
+    overflow:hidden;
+    background:#f6f6ff;
+}
+.scroll-track{
+    display:flex;
+    animation:scroll 22s linear infinite;
+}
+@keyframes scroll{
+    from{transform:translateX(0)}
+    to{transform:translateX(-50%)}
+}
+
+.brand-wrapper {
+    background: #f6f6ff;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.brand-scroll-track {
+    display: flex;
+    width: max-content;
+    animation: brandScroll 22s linear infinite;
+}
+
+@keyframes brandScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.brand-btn {
+    min-width: 160px;
+    height: 90px;
+    border-radius: 12px;
+    background: #fff;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-btn img {
+    max-width: 100px;
+    max-height: 70px;
+}
+
+.brand-scroll-track:hover {
+    animation-play-state: paused;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg bg-white border-bottom py-2">
+  <div class="container-fluid px-4">
+
+    <!-- LOGO -->
+    <a class="navbar-brand" href="#">
+      <img src="https://www.meesho.com/assets/svgicons/meeshoLogo.svg" width="150">
+    </a>
+
+    <!-- SEARCH BAR -->
+    <form class="d-flex flex-grow-1 mx-4">
+      <div class="input-group border rounded w-100">
+        <span class="input-group-text bg-white border-0">
+          <i class="fa-solid fa-magnifying-glass text-muted"></i>
+        </span>
+        <input type="text" class="form-control border-0"
+          placeholder="Try Saree, Kurti or Search by Product Code">
+      </div>
+    </form>
+
+    <!-- RIGHT NAV OPTIONS -->
+    <ul class="navbar-nav align-items-center">
+
+      <!-- Become a Supplier -->
+      <li class="nav-item px-3 border-end">
+        <a class="nav-link text-dark fw-normal" href="#">Become a Supplier</a>
+      </li>
+
+      <!-- Investor Relations -->
+      <li class="nav-item px-3 border-end">
+        <a class="nav-link text-dark fw-normal" href="#">Investor Relations</a>
+      </li>
+
+      <!-- Profile -->
+      <li class="nav-item px-3">
+        <a class="nav-link text-dark text-center d-flex flex-column align-items-center" href="#">
+          <i class="fa-solid fa-user fs-6"></i>
+          <span style="font-size:13px;">Profile</span>
+        </a>
+      </li>
+
+      <!-- Cart -->
+      <li class="nav-item px-3">
+        <a class="nav-link text-dark text-center d-flex flex-column align-items-center" href="#">
+          <i class="fa-solid fa-cart-arrow-down fs-6"></i>
+          <span style="font-size:13px;">Cart</span>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+
+
+<div class="bg-white border-bottom">
+  <div class="container-fluid px-4">
+    <div class="d-flex gap-4 py-3 overflow-auto" style="white-space: nowrap; scrollbar-width:none;">
+
+      <a href="#" class="text-dark text-decoration-none">Popular</a>
+      <a href="#" class="text-dark text-decoration-none">Kurti, Saree & Lehenga</a>
+      <a href="#" class="text-dark text-decoration-none">Women Western</a>
+      <a href="#" class="text-dark text-decoration-none">Lingerie</a>
+      <a href="#" class="text-dark text-decoration-none">Men</a>
+      <a href="#" class="text-dark text-decoration-none">Kids & Toys</a>
+      <a href="#" class="text-dark text-decoration-none">Home & Kitchen</a>
+      <a href="#" class="text-dark text-decoration-none">Beauty & Health</a>
+      <a href="#" class="text-dark text-decoration-none">Jewellery & Accessories</a>
+      <a href="#" class="text-dark text-decoration-none">Bags & Footwear</a>
+      <a href="#" class="text-dark text-decoration-none">Electronics</a>
+      <a href="#" class="text-dark text-decoration-none">Watches</a>
+      <a href="#" class="text-dark text-decoration-none">Sports & Fitness</a>
+      <a href="#" class="text-dark text-decoration-none">Car & Motorbike</a>
+      <a href="#" class="text-dark text-decoration-none">Office Supplies</a>
+      <a href="#" class="text-dark text-decoration-none">Grocery </a>
+      <a href="#" class="text-dark text-decoration-none">Books</a>
+      <a href="#" class="text-dark text-decoration-none">Pet Supplies</a>
+      <a href="#" class="text-dark text-decoration-none">Musical Instruments</a>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+<div class="banner">
+<img src="https://images.meesho.com/images/marketing/1760553615790.webp" class="img-fluid w-100">
+<div class="banner-content">
+<h1>Smart Shopping</h1>
+<h3>Trusted by Millions</h3>
+<button class="btn btn-light fw-bold text-danger px-4 py-2">Shop Now</button>
+</div>
+</div>
+
+
+<div class="container my-4">
+<div class="row benefits-bar text-center py-3">
+<div class="col"><img src="https://www.meesho.com/assets/Icons/returns.svg" width="20">7 Days Easy Return</div>
+<div class="col border-start border-end"><img src="https://www.meesho.com/assets/Icons/cod.svg" width="20">Cash on Delivery</div>
+<div class="col"><img src="https://www.meesho.com/assets/Icons/lowest-price.svg" width="20">Lowest Prices</div>
+</div>
+</div>
+
+
+<div class="container bg-white py-4">
+<div class="row text-center dress">
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634654837.webp"><p>Ethnic Wear</p></div>
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634725496.webp"><p>Western</p></div>
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634780426.webp"><p>Menswear</p></div>
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634814643.webp"><p>Footwear</p></div>
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634835018.webp"><p>Home</p></div>
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634871107.webp"><p>Beauty</p></div>
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634909968.webp"><p>Accessories</p></div>
+<div class="col"><img src="https://images.meesho.com/images/marketing/1744634937295.webp"><p>Grocery</p></div>
+</div>
+</div>
+
+<div class="position-relative bg-white">
+<img src="https://images.meesho.com/images/marketing/1744698265981.webp" class="img-fluid w-100">
+<a class="gold-btn">Shop Now</a>
+
+<div class="position-absolute bottom-0 end-0 me-5 mb-4 d-grid gap-4" style="grid-template-columns:repeat(2,1fr)">
+<div class="gold-card"><img src="https://images.meesho.com/images/marketing/1744722796811.webp"></div>
+<div class="gold-card"><img src="https://images.meesho.com/images/marketing/1744635113661.webp"></div>
+<div class="gold-card"><img src="https://images.meesho.com/images/marketing/1744635139351.webp"></div>
+<div class="gold-card"><img src="https://images.meesho.com/images/marketing/1744635189897.webp"></div>
+</div>
+</div>
+
+
+<div class="container-fluid brand-wrapper">
+    <div class="brand-scroll-track">
+
+        <!-- SET 1 -->
+        <div class="d-flex gap-3 me-3">
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159393231.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159302944.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1744636558884.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159322237.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159415385.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159377598.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1744636599446.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159363205.webp"></button>
+        </div>
+
+        <!-- SET 2 (DUPLICATE FOR INFINITE SCROLL) -->
+        <div class="d-flex gap-3">
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159393231.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159302944.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1744636558884.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159322237.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159415385.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159377598.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1744636599446.webp"></button>
+            <button class="brand-btn"><img src="https://images.meesho.com/images/marketing/1743159363205.webp"></button>
+        </div>
+
+    </div>
+</div>
+
+
+<footer class="bg-light py-5">
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <!-- LEFT -->
+      <div class="col-lg-4 col-md-6">
+        <h2 class="fw-semibold">Shop Non-Stop on Meesho</h2>
+        <p class="text-muted mb-1">Trusted by crores of Indians</p>
+        <p class="text-muted">Cash on Delivery | Free Delivery</p>
+
+        <div class="d-flex gap-3 mt-3">
+          <img src="https://images.meesho.com/images/pow/playstore-icon-big_400.webp"
+               alt="Google Play" height="40">
+          <img src="https://images.meesho.com/images/pow/appstore-icon-big_400.webp"
+               alt="App Store" height="40">
+        </div>
+      </div>
+
+      <!-- CAREERS -->
+      <div class="col-lg-2 col-md-3 col-6">
+        <a href="#" class="fw-medium text-dark text-decoration-none d-block mb-3">
+          Careers
+        </a>
+
+        <a href="#" class="text-dark text-decoration-none d-block mb-2">
+          Become a <br> supplier
+        </a>
+        <a href="#" class="text-dark text-decoration-none d-block mb-2">
+          Hall of Fame
+        </a>
+        <a href="#" class="text-dark text-decoration-none d-block">
+          Sitemap
+        </a>
+      </div>
+
+      <!-- LEGAL -->
+      <div class="col-lg-2 col-md-3 col-6">
+        <a href="#" class="fw-medium text-dark text-decoration-none d-block mb-3">
+          Legal and Policies
+        </a>
+
+        <a href="#" class="text-dark text-decoration-none d-block mb-2">
+          Meesho Tech Blog
+        </a>
+        <a href="#" class="text-dark text-decoration-none d-block">
+          Notices and Returns
+        </a>
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="fw-semibold mb-3">Reach out to us</h5>
+
+        <div class="d-flex gap-3">
+          <img src="https://images.meesho.com/images/pow/facebook.webp" height="22">
+          <img src="https://images.meesho.com/images/pow/instagram.webp" height="22">
+          <img src="https://images.meesho.com/images/pow/youtube.webp" height="22">
+          <img src="https://images.meesho.com/images/pow/linkedin.webp" height="22">
+          <img src="https://images.meesho.com/images/pow/twitter.webp" height="22">
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="fw-semibold mb-3">Contact Us</h5>
+        <p class="small text-muted mb-0">
+          Meesho Technologies Private Limited<br>
+          CIN: U62099KA2024PTC186568<br>
+          3rd Floor, Wing-E, Helios Business Park<br>
+          Kadubeesanahalli Village, Varthur Hobli<br>
+          Outer Ring Road, Bellandur<br>
+          Bangalore, Karnataka, India, 560103<br>
+          Email: query@meesho.com<br>
+          © 2015-2025 Meesho.com
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
